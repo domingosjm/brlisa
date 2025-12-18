@@ -1,0 +1,130 @@
+.transformation {
+  background: #F7FAFC;
+}
+
+.transformation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.transformation-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.transformation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+}
+
+.before-after {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: #F7FAFC;
+  gap: 20px;
+}
+
+.image-placeholder {
+  width: 140px;
+  height: 180px;
+  background: linear-gradient(135deg, #E2E8F0 0%, #CBD5E0 100%);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #718096;
+  font-size: 1.2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.image-placeholder.after {
+  background: linear-gradient(135deg, #48BB78 0%, #38A169 100%);
+  color: white;
+}
+
+.image-placeholder span {
+  z-index: 1;
+  position: relative;
+}
+
+.arrow {
+  font-size: 2rem;
+  color: #FF6B9D;
+  font-weight: 700;
+}
+
+.transformation-info {
+  padding: 30px;
+}
+
+.transformation-info h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2D3748;
+  margin-bottom: 10px;
+}
+
+.result {
+  color: #48BB78;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.testimonial {
+  color: #718096;
+  line-height: 1.7;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.transformation-cta {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.cta-text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2D3748;
+  margin-bottom: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .transformation-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .before-after {
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .image-placeholder {
+    width: 120px;
+    height: 160px;
+  }
+
+  .arrow {
+    font-size: 1.5rem;
+  }
+
+  .transformation-info {
+    padding: 20px;
+  }
+
+  .cta-text {
+    font-size: 1.4rem;
+  }
+}
